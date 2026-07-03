@@ -1,0 +1,50 @@
+[
+    {
+        "roll_no": "101",
+        "name": "Rahul Kumar",
+        "age": 22,
+        "course": "B.Tech CSE",
+        "marks": 85.0,
+        "grade": "A"
+    },
+    {
+        "roll_no": "102",
+        "name": "Amit Kumar",
+        "age": 21,
+        "course": "B.Tech CSE",
+        "marks": 78.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "103",
+        "name": "Priya Sharma",
+        "age": 22,
+        "course": "B.Tech AIML",
+        "marks": 92.0,
+        "grade": "A+"
+    },
+    {
+        "roll_no": "104",
+        "name": "Rohit Singh",
+        "age": 23,
+        "course": "B.Tech IT",
+        "marks": 67.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "105",
+        "name": "Neha Kumari",
+        "age": 21,
+        "course": "B.Tech AIML",
+        "marks": 88.0,
+        "grade": "A"
+    },
+    {
+        "roll_no": "106",
+        "name": "Pream",
+        "age": 23,
+        "course": "BCA",
+        "marks": 65.0,
+        "grade": "C"
+    }
+]
